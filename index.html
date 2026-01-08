@@ -1,196 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>N. B. Chate | GST & Tax Consultant</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitish Chate | GST & Tax Consultant</title>
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f4f7fb;color:#333}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-        }
+/* HERO */
+.hero{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:#fff;padding:70px 20px;text-align:center
+}
+.hero h1{font-size:42px;font-weight:700}
+.hero h1 span{color:#ffcc00}
+.hero p{margin:15px auto;max-width:700px;font-size:18px}
+.hero .experience{
+margin-top:10px;font-size:16px;color:#ffdd57;font-weight:600
+}
+.hero-buttons{margin-top:25px}
+.hero-buttons a{
+display:inline-block;margin:8px;padding:14px 28px;
+border-radius:40px;text-decoration:none;font-weight:600;
+transition:.3s
+}
+.btn-call{background:#ff9800;color:#fff}
+.btn-wa{background:#25d366;color:#fff}
+.btn-ln{background:#0a66c2;color:#fff}
+.hero-buttons a:hover{transform:translateY(-3px)}
 
-        body {
-            background: #f5f7fb;
-            color: #333;
-        }
+/* SECTION */
+section{max-width:1150px;margin:auto;padding:60px 20px}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:34px;color:#203a43}
+.section-title p{color:#555;margin-top:10px}
 
-        header {
-            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-            color: #fff;
-            padding: 40px 20px;
-            text-align: center;
-        }
+/* ABOUT */
+.about{
+background:#fff;border-radius:15px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+padding:40px;text-align:center
+}
+.about h3{color:#0f2027;margin-bottom:15px}
+.about p{font-size:17px;line-height:1.8}
 
-        header h1 {
-            font-size: 36px;
-            font-weight: 700;
-        }
+/* STATS */
+.stats{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;margin-top:40px
+}
+.stat-box{
+background:#fff;padding:30px;border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+text-align:center
+}
+.stat-box i{font-size:40px;color:#2c5364;margin-bottom:15px}
+.stat-box h4{font-size:28px;color:#203a43}
+.stat-box p{color:#666}
 
-        header p {
-            margin-top: 10px;
-            font-size: 18px;
-        }
+/* SERVICES */
+.services{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px
+}
+.service{
+background:#fff;border-radius:15px;padding:30px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.3s
+}
+.service:hover{transform:translateY(-8px)}
+.service i{font-size:36px;color:#2c5364;margin-bottom:15px}
+.service h4{margin-bottom:10px}
 
-        .btn-group {
-            margin-top: 20px;
-        }
+/* MARATHI */
+.marathi{
+background:#fff7e6;border-radius:15px;
+padding:35px;text-align:center;
+font-size:18px;line-height:1.9;
+box-shadow:0 12px 30px rgba(0,0,0,.08)
+}
 
-        .btn {
-            display: inline-block;
-            padding: 12px 25px;
-            margin: 8px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.3s;
-        }
+/* CONTACT */
+.contact{
+background:linear-gradient(135deg,#203a43,#2c5364);
+color:#fff;border-radius:15px;
+padding:45px;text-align:center
+}
+.contact p{font-size:18px;margin:10px 0}
+.contact a{color:#ffdd57;text-decoration:none;font-weight:600}
 
-        .btn-call {
-            background: #ff9800;
-            color: #fff;
-        }
-
-        .btn-call:hover {
-            background: #e68900;
-        }
-
-        .btn-whatsapp {
-            background: #25d366;
-            color: #fff;
-        }
-
-        .btn-whatsapp:hover {
-            background: #1ebc57;
-        }
-
-        .btn-linkedin {
-            background: #0a66c2;
-            color: #fff;
-        }
-
-        .btn-linkedin:hover {
-            background: #084a94;
-        }
-
-        section {
-            padding: 50px 20px;
-            max-width: 1100px;
-            margin: auto;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .section-title h2 {
-            font-size: 32px;
-            color: #203a43;
-        }
-
-        .about-box {
-            background: #fff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            text-align: center;
-        }
-
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
-
-        .service-card {
-            background: #fff;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            transition: 0.3s;
-        }
-
-        .service-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .marathi {
-            background: #fff7e6;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            text-align: center;
-            font-size: 18px;
-            line-height: 1.8;
-        }
-
-        .contact-box {
-            background: linear-gradient(135deg, #203a43, #2c5364);
-            color: #fff;
-            padding: 40px;
-            border-radius: 12px;
-            text-align: center;
-        }
-
-        .contact-box a {
-            color: #ffdd57;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        footer {
-            background: #0f2027;
-            color: #fff;
-            text-align: center;
-            padding: 15px;
-            font-size: 14px;
-        }
-    </style>
+/* FOOTER */
+footer{
+background:#0f2027;color:#fff;
+text-align:center;padding:15px;font-size:14px
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>N. B. Chate</h1>
-    <p>B.Com., D.I.T. | GST & Tax Consultant</p>
+<!-- HERO -->
+<div class="hero">
+<h1>Nitish <span>Chate</span></h1>
+<p>GST Consultant & Accounts Executive providing end-to-end GST, Income Tax & Audit compliance services for businesses and professionals.</p>
+<div class="experience">✔ 10+ Years of Practical GST & Tax Compliance Experience</div>
 
-    <div class="btn-group">
-        <a href="tel:7276006300" class="btn btn-call">📞 Call</a>
-        <a href="https://wa.me/917276006300" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
-        <a href="https://linkedin.com/in/nitish-chate-3482b53a5" target="_blank" class="btn btn-linkedin">
-            <i class="fab fa-linkedin"></i> LinkedIn
-        </a>
-    </div>
-</header>
+<div class="hero-buttons">
+<a href="tel:7276006300" class="btn-call"><i class="fa fa-phone"></i> Call Now</a>
+<a href="https://wa.me/917276006300" target="_blank" class="btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+<a href="https://linkedin.com/in/nitish-chate-3482b53a5" target="_blank" class="btn-ln"><i class="fab fa-linkedin"></i> LinkedIn</a>
+</div>
+</div>
 
+<!-- ABOUT -->
 <section>
-    <div class="section-title">
-        <h2>Contact Us</h2>
-    </div>
+<div class="section-title">
+<h2>About the Consultant</h2>
+<p>Professional background & compliance expertise</p>
+</div>
 
-    <div class="contact-box">
-        <p>📍 Kolhapur, Maharashtra</p>
-        <p>📞 7276006300 | 8626009595</p>
-        <p>📧 nitishchate1214@gmail.com</p>
-        <p>
-            🔗 <a href="https://linkedin.com/in/nitish-chate-3482b53a5" target="_blank">
-                linkedin.com/in/nitish-chate-3482b53a5
-            </a>
-        </p>
-    </div>
+<div class="about">
+<h3>B.Com | Diploma in Taxation (DIT)</h3>
+<p>
+I am a <strong>GST Consultant & Accounts Executive</strong> with over <strong>10+ years of hands-on experience</strong>
+in GST compliance, return filing, reconciliations, registrations, accounting support, and audit assistance.
+I have handled GST compliance for proprietorships, partnership firms, and small to mid-sized businesses,
+ensuring <strong>accuracy, timely filings, and statutory compliance</strong>.
+</p>
+</div>
+
+<div class="stats">
+<div class="stat-box">
+<i class="fa fa-calendar-check"></i>
+<h4>10+ Years</h4>
+<p>Industry Experience</p>
+</div>
+<div class="stat-box">
+<i class="fa fa-file-invoice"></i>
+<h4>1000+</h4>
+<p>GST Returns Filed</p>
+</div>
+<div class="stat-box">
+<i class="fa fa-handshake"></i>
+<h4>Trusted</h4>
+<p>Client Relationships</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section>
+<div class="section-title">
+<h2>Professional Services</h2>
+<p>Complete GST & Tax compliance under one roof</p>
+</div>
+
+<div class="services">
+<div class="service">
+<i class="fa fa-id-card"></i>
+<h4>GST Registration</h4>
+<p>New registration, amendment, cancellation & documentation.</p>
+</div>
+
+<div class="service">
+<i class="fa fa-file-lines"></i>
+<h4>GST Return Filing</h4>
+<p>GSTR-1, GSTR-3B, GSTR-9 with reconciliation & accuracy checks.</p>
+</div>
+
+<div class="service">
+<i class="fa fa-scale-balanced"></i>
+<h4>GST Reconciliation</h4>
+<p>GSTR-2B vs Books reconciliation & corrections.</p>
+</div>
+
+<div class="service">
+<i class="fa fa-indian-rupee-sign"></i>
+<h4>Income Tax Return</h4>
+<p>ITR filing & tax finalization for individuals & businesses.</p>
+</div>
+
+<div class="service">
+<i class="fa fa-clipboard-check"></i>
+<h4>Tax Audit Support</h4>
+<p>Audit documentation, working papers & compliance support.</p>
+</div>
+
+<div class="service">
+<i class="fa fa-book"></i>
+<h4>Accounting Support</h4>
+<p>Basic accounting, ledger review & Tally assistance.</p>
+</div>
+</div>
+</section>
+
+<!-- MARATHI -->
+<section>
+<div class="section-title">
+<h2>मराठी माहिती</h2>
+</div>
+
+<div class="marathi">
+GST Registration, GST Return Filing, Income Tax Return व Tax Audit ची सर्व कामे केली जातात.  
+<br><strong>१०+ वर्षांचा अनुभव असलेली विश्वसनीय सेवा.</strong><br><br>
+गरज असल्यास नक्की संपर्क करा.<br>
+📞 <strong>7276006300</strong>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<div class="section-title">
+<h2>Contact Details</h2>
+</div>
+
+<div class="contact">
+<p>📍 Kolhapur, Maharashtra, India</p>
+<p>📞 7276006300 | 8626009595</p>
+<p>📧 nitishchate1214@gmail.com</p>
+<p>🔗 <a href="https://linkedin.com/in/nitish-chate-3482b53a5" target="_blank">LinkedIn Profile</a></p>
+</div>
 </section>
 
 <footer>
-    © 2026 N. B. Chate – GST & Tax Consultancy | All Rights Reserved
+© 2026 Nitish Chate – GST & Tax Consultancy | Compliance with Confidence
 </footer>
 
 </body>
